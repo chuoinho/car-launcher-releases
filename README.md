@@ -2,12 +2,39 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.11` (`versionCode: 10011`)
+## Phiên bản hiện tại: `v1.0.17` (`versionCode: 10017`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `62266c789d661352fb22af65a6c9bc2c7d9ffdfd176cca3e09c5eabd8499a1bd`
+- **SHA-256 (APK)**: `9fe2b3e26b1ec6be660e14b7ac58a0629a8ae5086ef920cb23f95f026e30d357`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.17
+- **Đa ngôn ngữ toàn diện (20 ngôn ngữ)**: hỗ trợ đầy đủ **Tiếng Việt, English, العربية, Čeština, Dansk, Deutsch, Español, Suomi, Français, Magyar, Italiano, Norsk bokmål, Nederlands, Polski, Português, Română, Русский, Svenska, Українська, 中文** trên toàn bộ giao diện điện thoại, màn hình xe, App Drawer, OTA, Voice, Thời tiết, Bong bóng tốc độ, Readiness Checks và Cài đặt (`413` chuỗi launcher + `838` chuỗi nền tảng).
+- **Nút chọn Ngôn ngữ & Fallback tự động**: bổ sung mục **Ngôn ngữ / Language** trong tab Cài đặt (dùng `LocaleManager` Android 13+), mặc định theo **ngôn ngữ máy** và tự động chuyển về **Tiếng Anh (`English`)** nếu ngôn ngữ máy chưa nằm trong 20 ngôn ngữ hỗ trợ.
+- **Loại bỏ hardcode ngôn ngữ**: chuyển toàn bộ chuỗi giao diện Kotlin sang `R.string.cl_*`, giữ nguyên regex bắt thông báo cảnh báo tốc độ Vietmap để hoạt động ổn định bất kể ngôn ngữ hiển thị.
+
+### Thay đổi trong v1.0.16
+- **Sửa triệt để cảm ứng app nhúng (`:carapps` & `CarSlotSurface`)**: đơn giản hóa đường truyền cảm ứng qua `oneway` Binder trực tiếp (bỏ hàng đợi `TouchQueue`), đồng bộ kích thước `1:1` với `VirtualDisplay`, tách launch app khỏi `slotOps` và tự làm mới `SlotTouchTransform` qua `DisplayListener` để hết chậm và lệch khi mới mở app.
+- **Ngắt kết nối chủ động & dừng retry thừa**: sửa lỗi tự thử kết nối lại 5 lần khi ngắt xe / tắt Bluetooth / tắt Wi-Fi, đồng thời thêm nút **Ngắt kết nối / Dừng thử lại** ngay trên Trang chủ.
+
+### Thay đổi trong v1.0.15
+- **Kiến trúc v2 sạch và ổn định trên Android Auto**:
+  - Tối ưu APK với R8/single-DEX (giảm từ ~92 MB xuống ~17.3 MB).
+  - Ổn định giao diện 2-slot `SurfaceView`/`TextureView`, swap zero-IPC, sửa lỗi input/voice/share.
+  - Xây lại CarApps display server cho Android 14–17, loại bỏ `AppFreezer`/`KeepAside`, sửa main-thread IO và `LocalAdb`/mDNS.
+  - Gia cố `ProjectionService`/`ShellWifi`/`HeadUnitNetwork` + port 5 bản vá upstream AARE, tự phục hồi USB/Bluetooth.
+  - Tối ưu pipeline Video/Audio/Focus và loại bỏ code thừa.
+
+### Thay đổi trong v1.0.14
+- **Tối ưu `:carapps` & nạp App tức thì**: bổ sung lazy icon cache, bỏ chờ ping 5s & bỏ restart `tcpip:5555`.
+- **Chủ đề & Hiển thị**: hỗ trợ Sáng/Tối/Tự động theo hệ thống cho màn xe (không sửa hệ thống điện thoại), hỗ trợ thông báo chuẩn & backfill khi kết nối, sửa cảm ứng khe phụ và tự chỉnh layout 2/3 cột YouTube khi đổi Chia đôi <-> Toàn màn hình.
+
+### Thay đổi trong v1.0.13
+- Sửa trùng tên xe, chuẩn hóa tiếng Việt & UI điện thoại (Preview ngang, Dock, Cài đặt trực quan) và DHU (3 cột ultrawide `1920×720`, `SlotMiniBar` không cắt nút thu gọn, `InfoPanel` kèm đồng hồ & nút bật nhanh).
+
+### Thay đổi trong v1.0.12
+- Refactor toàn diện Waves 1–6 (Android 13+ SDK 33+, tách controller/UI/domain, bổ sung unit test) và thêm menu chọn kích thước màn hình trong `dhu.bat`.
 
 ### Thay đổi trong v1.0.11
 - **Sửa triệt để lỗi `<-> Đổi chỗ` (`CarDisplayServerImpl` & `CarRuntime`)**:
