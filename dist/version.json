@@ -1,7 +1,7 @@
 {
-    "versionCode": 10017,
-    "versionName": "1.0.17",
+    "versionCode": 10018,
+    "versionName": "1.0.18",
     "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "9fe2b3e26b1ec6be660e14b7ac58a0629a8ae5086ef920cb23f95f026e30d357",
-    "notes": "v1.0.17: Hỗ trợ đầy đủ đa ngôn ngữ (20 ngôn ngữ: Tiếng Việt, English, العربية, Čeština, Dansk, Deutsch, Español, Suomi, Français, Magyar, Italiano, Norsk bokmål, Nederlands, Polski, Português, Română, Русский, Svenska, Українська, 中文); bổ sung nút chọn Ngôn ngữ trong Cài đặt; mặc định theo ngôn ngữ máy và tự động chuyển về Tiếng Anh nếu ngôn ngữ máy chưa được hỗ trợ; loại bỏ toàn bộ chuỗi UI hardcode."
+    "sha256": "a314044855024601ea41807d46f57f61d705928597782afef604509c63022b2f",
+    "notes": "v1.0.18: Sửa lỗi không hiển thị ứng dụng điện thoại lên màn hình xe khi điện thoại đang khóa màn hình (CarDisplayClient không còn chặn/xóa Surface khi keyguard đang khóa, đồng thời vẫn giữ không làm sáng màn khóa điện thoại trong túi trên Android 13–17)."
 }

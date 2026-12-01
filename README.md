@@ -2,12 +2,15 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.17` (`versionCode: 10017`)
+## Phiên bản hiện tại: `v1.0.18` (`versionCode: 10018`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `9fe2b3e26b1ec6be660e14b7ac58a0629a8ae5086ef920cb23f95f026e30d357`
+- **SHA-256 (APK)**: `a314044855024601ea41807d46f57f61d705928597782afef604509c63022b2f`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.18
+- **Hiển thị ứng dụng điện thoại ngay cả khi điện thoại đang khóa màn hình (`CarDisplayClient`)**: sửa lỗi khi người dùng lên xe mà điện thoại đang khóa màn hình (`keyguard locked`), `CarDisplayClient` truyền `null` thay vì `Surface` vào `attachSlot` và chặn `setSurface`, khiến màn hình xe chỉ hiện vỏ `CarLauncher` mà không hiện ứng dụng điện thoại. Vẫn giữ cơ chế không bật `SCREEN_DIM_WAKE_LOCK` trên màn khóa điện thoại khi chạy fallback `ownPowerGroup == false`.
 
 ### Thay đổi trong v1.0.17
 - **Đa ngôn ngữ toàn diện (20 ngôn ngữ)**: hỗ trợ đầy đủ **Tiếng Việt, English, العربية, Čeština, Dansk, Deutsch, Español, Suomi, Français, Magyar, Italiano, Norsk bokmål, Nederlands, Polski, Português, Română, Русский, Svenska, Українська, 中文** trên toàn bộ giao diện điện thoại, màn hình xe, App Drawer, OTA, Voice, Thời tiết, Bong bóng tốc độ, Readiness Checks và Cài đặt (`413` chuỗi launcher + `838` chuỗi nền tảng).
