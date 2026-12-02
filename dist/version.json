@@ -1,7 +1,7 @@
 {
-    "versionCode": 10018,
-    "versionName": "1.0.18",
+    "versionCode": 10019,
+    "versionName": "1.0.19",
     "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "a314044855024601ea41807d46f57f61d705928597782afef604509c63022b2f",
-    "notes": "v1.0.18: Sửa lỗi không hiển thị ứng dụng điện thoại lên màn hình xe khi điện thoại đang khóa màn hình (CarDisplayClient không còn chặn/xóa Surface khi keyguard đang khóa, đồng thời vẫn giữ không làm sáng màn khóa điện thoại trong túi trên Android 13–17)."
+    "sha256": "2b09e3735bca0c3f3a1575acf257525fc142b1e2a433c12c41a86b9611728c02",
+    "notes": "v1.0.19: (1) Bổ sung tùy chọn Bố cục thẻ màn xe (Tự động / 2 thẻ / 3 thẻ) trong Cài đặt và nâng ngưỡng Tự động lên 1400x540dp (tỉ lệ >= 2.0) để màn hình nhỏ hoặc báo DPI thấp không bị chia 3 oan; (2) Sửa lỗi race condition đọc kích thước cũ sau khi resize VirtualDisplay trong CarDisplayServerImpl giúp cảm ứng ở các slot chính xác ngay sau khi đổi bố cục hoặc mở app."
 }

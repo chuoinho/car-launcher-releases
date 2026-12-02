@@ -2,12 +2,18 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.18` (`versionCode: 10018`)
+## Phiên bản hiện tại: `v1.0.19` (`versionCode: 10019`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `a314044855024601ea41807d46f57f61d705928597782afef604509c63022b2f`
+- **SHA-256 (APK)**: `2b09e3735bca0c3f3a1575acf257525fc142b1e2a433c12c41a86b9611728c02`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.19
+- **Tùy chọn bố cục 2 / 3 thẻ & chống chia 3 oan trên màn hình nhỏ (`HomeGeometry`, `PhoneSettingsTab`)**:
+  - Thêm mục **Bố cục thẻ màn xe** (`Tự động` / `2 thẻ` / `3 thẻ`, đồng bộ backup & 20 ngôn ngữ).
+  - Nâng ngưỡng `Tự động` lên `widthDp >= 1400 && heightDp >= 540 && ratio >= 2.0` để các màn hình nhỏ hoặc đầu xe báo DPI thấp (`1280×480`, `1184×480dp`) giữ nguyên 2 thẻ to rõ.
+- **Sửa lỗi lệch cảm ứng sau khi resize khe (`CarDisplayServerImpl`)**: đặt lại `SlotTouchTransform` về `1:1` ngay sau `virtualDisplay.resize(...)` và để `DisplayListener.onDisplayChanged` cập nhật lại sau khi `DisplayManagerService` hoàn tất resize, tránh cache nhầm kích thước cũ.
 
 ### Thay đổi trong v1.0.18
 - **Hiển thị ứng dụng điện thoại ngay cả khi điện thoại đang khóa màn hình (`CarDisplayClient`)**: sửa lỗi khi người dùng lên xe mà điện thoại đang khóa màn hình (`keyguard locked`), `CarDisplayClient` truyền `null` thay vì `Surface` vào `attachSlot` và chặn `setSurface`, khiến màn hình xe chỉ hiện vỏ `CarLauncher` mà không hiện ứng dụng điện thoại. Vẫn giữ cơ chế không bật `SCREEN_DIM_WAKE_LOCK` trên màn khóa điện thoại khi chạy fallback `ownPowerGroup == false`.
