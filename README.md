@@ -2,12 +2,17 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.19` (`versionCode: 10019`)
+## Phiên bản hiện tại: `v1.0.21` (`versionCode: 10021`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `2b09e3735bca0c3f3a1575acf257525fc142b1e2a433c12c41a86b9611728c02`
+- **SHA-256 (APK)**: `9a95cd563ba0dea7e9c5817c0bf33d09c8a4bc4a97bd1226ee0550df862f6b29`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.21
+- **Thanh Dock & Trạng thái kết nối (`CarShell`, `PhoneStatus`)**: tinh gọn thanh Dock (`DockMetrics`), gỡ `RailWidgets` thừa và bổ sung cảnh báo trực quan khi điện thoại mất kết nối Internet (`phone_status_no_internet` đồng bộ 20 ngôn ngữ).
+- **Cảm ứng khe nhúng & Đầu xe (`SlotTouchInput`, `TouchGesture`, `TouchMapper`, `CarDisplayServerImpl`, `InProcessLauncher`)**: nâng cấp pipeline chạm và ánh xạ tọa độ/chuyển động trong khe (`SlotTouchTransform`), bổ sung unit test `SlotTouchInputTest`, `TouchGestureTest`, `SlotInputRoutingTest`, `SlotTouchTransformRuntimeTest`.
+- **Giọng nói & Chia khe (`OfflineVoiceEngine`, `CarVoiceController`, `VoiceCommandParser`, `CarHomeTwoSlot`)**: cải tiến nhận diện giọng nói và xử lý lệnh, dọn code thừa và đồng bộ test.
 
 ### Thay đổi trong v1.0.19
 - **Tùy chọn bố cục 2 / 3 thẻ & chống chia 3 oan trên màn hình nhỏ (`HomeGeometry`, `PhoneSettingsTab`)**:

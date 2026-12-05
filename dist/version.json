@@ -1,7 +1,7 @@
 {
-    "versionCode": 10019,
-    "versionName": "1.0.19",
+    "versionCode": 10021,
+    "versionName": "1.0.21",
     "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "2b09e3735bca0c3f3a1575acf257525fc142b1e2a433c12c41a86b9611728c02",
-    "notes": "v1.0.19: (1) Bổ sung tùy chọn Bố cục thẻ màn xe (Tự động / 2 thẻ / 3 thẻ) trong Cài đặt và nâng ngưỡng Tự động lên 1400x540dp (tỉ lệ >= 2.0) để màn hình nhỏ hoặc báo DPI thấp không bị chia 3 oan; (2) Sửa lỗi race condition đọc kích thước cũ sau khi resize VirtualDisplay trong CarDisplayServerImpl giúp cảm ứng ở các slot chính xác ngay sau khi đổi bố cục hoặc mở app."
+    "sha256": "9a95cd563ba0dea7e9c5817c0bf33d09c8a4bc4a97bd1226ee0550df862f6b29",
+    "notes": "v1.0.21: (1) Tinh gọn thanh Dock (CarShell), bỏ RailWidgets thừa và hiển thị cảnh báo khi điện thoại mất kết nối Internet (PhoneStatus); (2) Tối ưu đường cảm ứng khe nhúng (SlotTouchInput, TouchGesture, TouchMapper, SlotTouchTransform, CarDisplayServerImpl, InProcessLauncher); (3) Cải tiến nhận diện giọng nói & bộ phân tích lệnh (OfflineVoiceEngine, CarVoiceController, VoiceCommandParser) kèm đồng bộ 20 ngôn ngữ."
 }
