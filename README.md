@@ -2,12 +2,18 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.22` (`versionCode: 10022`)
+## Phiên bản hiện tại: `v1.0.23` (`versionCode: 10023`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `422a1f925ac6266299333db7ab82db43ebf6eb6dc986fa8cab562b23d1485fd8`
+- **SHA-256 (APK)**: `5ed6c15ac2da85c076aa24afc3cf2d7f29ca82964addbfbb50a8ecb470767202`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.23
+- **Sửa triệt để lỗi YouTube bị kẹt giao diện 1 cột khi mở Toàn màn hình hoặc màn hình lớn (`InProcessLauncher`, `CarDisplayServerImpl`, `CarDisplayServerSlotTest`)**:
+  - Phân loại mức độ ưu tiên tiến trình (`ProcessState`: `NOT_RUNNING`, `IDLE_BACKGROUND`, `ACTIVE`) theo ngưỡng `IMPORTANCE_PERCEPTIBLE`; nhận diện tiến trình nền nhàn rỗi (`IMPORTANCE_CACHED`, `IMPORTANCE_SERVICE`, `IMPORTANCE_TOP_SLEEPING`, `IMPORTANCE_CANT_SAVE_STATE`) sinh ra từ màn hình điện thoại (`sw < 600dp`).
+  - Chủ động reset tiến trình nền nhàn rỗi của `*.android.youtube` trước khi gắn/launch vào `VirtualDisplay` (trên cả `launchSlot` và `launchUriSlot`), đồng thời truyền `assumeCold` để bỏ qua race condition khi mồi cửa sổ tablet (`900×600dp`) cho khe phụ hẹp trước khi kéo Fullscreen thành Grid 2–3 cột.
+  - Vẫn bảo toàn các phiên YouTube đang chạy tích cực trên khe xe hoặc đang phát nhạc nền / PiP (`importance <= IMPORTANCE_PERCEPTIBLE`) để không ngắt ngang âm thanh của người dùng.
 
 ### Thay đổi trong v1.0.22
 - **Pipeline cảm ứng khe nhúng (`SlotTouchQueue`, `SlotTouchInput`, `SlotTouchTransform`, `CarDisplayServerImpl`, `Hidden`)**: bổ sung hàng đợi gửi FIFO trên luồng daemon tách khỏi Main Thread, gộp `ACTION_MOVE` giảm trễ Binder, loại bỏ `ACTION_DOWN` rơi vào viền đen letterbox/pillarbox, tự hủy gesture khi lệch kích thước surface tạm thời tránh kẹt cảm ứng và thu hẹp điều kiện tắt `CAP_INJECT`.

@@ -1,7 +1,7 @@
 {
-    "versionCode": 10022,
-    "versionName": "1.0.22",
+    "versionCode": 10023,
+    "versionName": "1.0.23",
     "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "422a1f925ac6266299333db7ab82db43ebf6eb6dc986fa8cab562b23d1485fd8",
-    "notes": "v1.0.22: (1) Hàng đợi cảm ứng FIFO cho khe nhúng (SlotTouchQueue), chặn chạm nhầm viền đen letterbox/pillarbox (SlotTouchTransform) và tự phục hồi khi lệch kích thước (SlotTouchInput); (2) Tối ưu tắt/bật màn hình điện thoại & tự khôi phục bảng điều khiển (PhoneScreenPower, PanelPowerRecovery, PhonePanel) kèm đồng bộ 20 ngôn ngữ cho :carapps; (3) Gia cố 8 nhóm cơ chế ổn định: kiểm tra quyền cốt lõi, regex tốc độ Vietmap chuẩn Unicode, thẻ thời tiết FlowRow, audio/focus/reconnect và certificate store."
+    "sha256": "5ed6c15ac2da85c076aa24afc3cf2d7f29ca82964addbfbb50a8ecb470767202",
+    "notes": "v1.0.23: Sửa lỗi YouTube bị kẹt giao diện 1 cột khi mở Toàn màn hình hoặc màn hình lớn — tự động reset tiến trình nền nhàn rỗi sinh ra từ màn điện thoại (importance > IMPORTANCE_PERCEPTIBLE) trước khi launch lên VirtualDisplay (cả launch thường và URI), khử race condition sau forceStopPackage khi mồi cửa sổ tablet, đồng thời giữ nguyên phiên phát nhạc/PiP đang hoạt động."
 }
