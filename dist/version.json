@@ -1,7 +1,7 @@
 {
-    "versionCode": 10021,
-    "versionName": "1.0.21",
+    "versionCode": 10022,
+    "versionName": "1.0.22",
     "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "9a95cd563ba0dea7e9c5817c0bf33d09c8a4bc4a97bd1226ee0550df862f6b29",
-    "notes": "v1.0.21: (1) Tinh gọn thanh Dock (CarShell), bỏ RailWidgets thừa và hiển thị cảnh báo khi điện thoại mất kết nối Internet (PhoneStatus); (2) Tối ưu đường cảm ứng khe nhúng (SlotTouchInput, TouchGesture, TouchMapper, SlotTouchTransform, CarDisplayServerImpl, InProcessLauncher); (3) Cải tiến nhận diện giọng nói & bộ phân tích lệnh (OfflineVoiceEngine, CarVoiceController, VoiceCommandParser) kèm đồng bộ 20 ngôn ngữ."
+    "sha256": "422a1f925ac6266299333db7ab82db43ebf6eb6dc986fa8cab562b23d1485fd8",
+    "notes": "v1.0.22: (1) Hàng đợi cảm ứng FIFO cho khe nhúng (SlotTouchQueue), chặn chạm nhầm viền đen letterbox/pillarbox (SlotTouchTransform) và tự phục hồi khi lệch kích thước (SlotTouchInput); (2) Tối ưu tắt/bật màn hình điện thoại & tự khôi phục bảng điều khiển (PhoneScreenPower, PanelPowerRecovery, PhonePanel) kèm đồng bộ 20 ngôn ngữ cho :carapps; (3) Gia cố 8 nhóm cơ chế ổn định: kiểm tra quyền cốt lõi, regex tốc độ Vietmap chuẩn Unicode, thẻ thời tiết FlowRow, audio/focus/reconnect và certificate store."
 }

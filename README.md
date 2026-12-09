@@ -2,12 +2,17 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
 
-## Phiên bản hiện tại: `v1.0.21` (`versionCode: 10021`)
+## Phiên bản hiện tại: `v1.0.22` (`versionCode: 10022`)
 
 - **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `9a95cd563ba0dea7e9c5817c0bf33d09c8a4bc4a97bd1226ee0550df862f6b29`
+- **SHA-256 (APK)**: `422a1f925ac6266299333db7ab82db43ebf6eb6dc986fa8cab562b23d1485fd8`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+### Thay đổi trong v1.0.22
+- **Pipeline cảm ứng khe nhúng (`SlotTouchQueue`, `SlotTouchInput`, `SlotTouchTransform`, `CarDisplayServerImpl`, `Hidden`)**: bổ sung hàng đợi gửi FIFO trên luồng daemon tách khỏi Main Thread, gộp `ACTION_MOVE` giảm trễ Binder, loại bỏ `ACTION_DOWN` rơi vào viền đen letterbox/pillarbox, tự hủy gesture khi lệch kích thước surface tạm thời tránh kẹt cảm ứng và thu hẹp điều kiện tắt `CAP_INJECT`.
+- **Quản lý màn hình & độ ổn định `:carapps` (`PhoneScreenPower`, `PhonePanel`, `PanelPowerRecovery`, `CarVirtualDevice`)**: tách logic tắt màn hình điện thoại an toàn kèm tự động phục hồi panel điều khiển khi rời xe/ngắt kết nối, đồng thời đồng bộ 20 ngôn ngữ cho module `:carapps`.
+- **Gia cố vận hành & sửa 8 nhóm lỗi người dùng thực tế**: siết kiểm tra quyền cốt lõi trước khi chạy (`PhoneHomeTab`), sửa regex Unicode bắt cảnh báo camera tốc độ Vietmap (`SpeedAlertParser`), tối ưu thẻ thời tiết `FlowRow`, hardening `PhoneMute`, `PhoneLocationFeed`, `PhoneStatusBridge`, `CertificateStore` và kiểm chứng 6 kích thước màn hình DHU (`480p`, `720p`, `wide`, `1080p`, `ultrawide`, `portrait`).
 
 ### Thay đổi trong v1.0.21
 - **Thanh Dock & Trạng thái kết nối (`CarShell`, `PhoneStatus`)**: tinh gọn thanh Dock (`DockMetrics`), gỡ `RailWidgets` thừa và bổ sung cảnh báo trực quan khi điện thoại mất kết nối Internet (`phone_status_no_internet` đồng bộ 20 ngôn ngữ).
