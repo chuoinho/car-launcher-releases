@@ -1,7 +1,7 @@
 {
-    "versionCode": 10023,
-    "versionName": "1.0.23",
-    "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk",
-    "sha256": "5ed6c15ac2da85c076aa24afc3cf2d7f29ca82964addbfbb50a8ecb470767202",
-    "notes": "v1.0.23: Sửa lỗi YouTube bị kẹt giao diện 1 cột khi mở Toàn màn hình hoặc màn hình lớn — tự động reset tiến trình nền nhàn rỗi sinh ra từ màn điện thoại (importance > IMPORTANCE_PERCEPTIBLE) trước khi launch lên VirtualDisplay (cả launch thường và URI), khử race condition sau forceStopPackage khi mồi cửa sổ tablet, đồng thời giữ nguyên phiên phát nhạc/PiP đang hoạt động."
+    "versionCode": 10027,
+    "versionName": "1.0.27",
+    "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.27.apk",
+    "sha256": "26352f00fde65c51352606eb80c4ce24d2450c66e5b4ece77ebe8fbd06555f7a",
+    "notes": "v1.0.27:\n• Khi ứng dụng không mở được trên xe, app chỉ rõ cần bật gì trong Tùy chọn nhà phát triển và tự chạy lại sau khi bật.\n• Xiaomi, OPPO: hướng dẫn bật công tắc cho phép chạm từ xe, tự xin lại quyền còn thiếu.\n• Xe nhận điện thoại nhưng chưa trả lời: chờ tới 2 phút, tự đặt lại USB, báo khi cần rút cáp cắm lại.\n• Không còn hỏi Tin cậy khi nối xe. Giữ sẵn hai chứng chỉ để dự phòng.\n\nNếu đang dùng CarLauncher cũ (1.0.23 trở về trước), không cập nhật đè được: hãy tải Fx Auto từ trang phát hành và cài mới."
 }

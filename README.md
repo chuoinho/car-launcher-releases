@@ -1,13 +1,21 @@
-# CarLauncher OTA Releases
+# Fx Auto OTA Releases
 
-Kho lưu trữ bản cài đặt công khai (OTA) cho **CarLauncher** (`com.car.launcher`).
+Kho lưu trữ bản cài đặt công khai (OTA) cho **Fx Auto** (`com.fxauto.app`), trước đây là CarLauncher.
 
-## Phiên bản hiện tại: `v1.0.23` (`versionCode: 10023`)
+## Phiên bản hiện tại: `v1.0.27` (`versionCode: 10027`)
 
-- **Tải APK trực tiếp**: [`dist/car-launcher-debug.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/car-launcher-debug.apk)
+- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.27.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.27.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `5ed6c15ac2da85c076aa24afc3cf2d7f29ca82964addbfbb50a8ecb470767202`
+- **SHA-256 (APK)**: `26352f00fde65c51352606eb80c4ce24d2450c66e5b4ece77ebe8fbd06555f7a`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
+
+CarLauncher cũ (`com.car.launcher`, 1.0.23 trở về trước) là ứng dụng khác nên không cập nhật đè được: cài Fx Auto từ liên kết trên.
+
+### Thay đổi trong v1.0.27
+- Khi ứng dụng không mở được trên xe, app chỉ rõ cần bật gì trong Tùy chọn nhà phát triển và tự chạy lại sau khi bật.
+- Xiaomi, OPPO: hướng dẫn bật công tắc cho phép chạm từ xe, tự xin lại quyền còn thiếu.
+- Xe nhận điện thoại nhưng chưa trả lời: chờ tới 2 phút, tự đặt lại USB, báo khi cần rút cáp cắm lại.
+- Không còn hỏi Tin cậy khi nối xe. Giữ sẵn hai chứng chỉ để dự phòng.
 
 ### Thay đổi trong v1.0.23
 - **Sửa triệt để lỗi YouTube bị kẹt giao diện 1 cột khi mở Toàn màn hình hoặc màn hình lớn (`InProcessLauncher`, `CarDisplayServerImpl`, `CarDisplayServerSlotTest`)**:
