@@ -2,14 +2,20 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **Fx Auto** (`com.fxauto.app`), trước đây là CarLauncher.
 
-## Phiên bản hiện tại: `v1.0.27` (`versionCode: 10027`)
+## Phiên bản hiện tại: `v1.0.28` (`versionCode: 10028`)
 
-- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.27.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.27.apk)
+- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.28.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.28.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `26352f00fde65c51352606eb80c4ce24d2450c66e5b4ece77ebe8fbd06555f7a`
+- **SHA-256 (APK)**: `814d715a09334bd74c22fbef2720e0fe8da71231c2bcd6d0bbbcbbd27ba424fd`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
 
 CarLauncher cũ (`com.car.launcher`, 1.0.23 trở về trước) là ứng dụng khác nên không cập nhật đè được: cài Fx Auto từ liên kết trên.
+
+### Thay đổi trong v1.0.28
+- Giao diện điện thoại làm lại: ít chữ, nhiều hình, trang chính cho biết ngay máy đã sẵn sàng lên xe chưa và cần bấm gì.
+- Cắm cáp khi đang ở chế độ an toàn: app tự tắt chế độ này trước khi chiếu. Nếu xe không nhận điện thoại vì vậy, app ghi nhớ xe và không tự bật lại chế độ an toàn sau chuyến đi.
+- Phát hiện khi đã nối mà xe không nhận hình, kèm hướng dẫn nối lại từng bước và trang tự kiểm tra.
+- Nút Thử ngay kiểm tra cả hình lẫn chạm ngay trên điện thoại, không cần ra xe.
 
 ### Thay đổi trong v1.0.27
 - Khi ứng dụng không mở được trên xe, app chỉ rõ cần bật gì trong Tùy chọn nhà phát triển và tự chạy lại sau khi bật.
