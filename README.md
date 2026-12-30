@@ -2,14 +2,23 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **Fx Auto** (`com.fxauto.app`), trước đây là CarLauncher.
 
-## Phiên bản hiện tại: `v1.0.28` (`versionCode: 10028`)
+## Phiên bản hiện tại: `v1.0.29` (`versionCode: 10029`)
 
-- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.28.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.28.apk)
+- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.29.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.29.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `814d715a09334bd74c22fbef2720e0fe8da71231c2bcd6d0bbbcbbd27ba424fd`
+- **SHA-256 (APK)**: `b9943f120ddf00ddcf0d30b5cf61043cf46de27f8f0eaf197df87a5a5a4126a5`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
 
 CarLauncher cũ (`com.car.launcher`, 1.0.23 trở về trước) là ứng dụng khác nên không cập nhật đè được: cài Fx Auto từ liên kết trên.
+
+### Thay đổi trong v1.0.29
+- Nối cáp ổn định hơn: rút cáp cắm lại nhanh không còn bị app làm đứt kết nối. Vừa khởi động lại điện thoại mà cắm vào xe ở nơi có Wi-Fi, app chuẩn bị xong mới chiếu, để rời Wi-Fi vẫn dùng được ứng dụng; riêng lần cắm đó có thể lên hình chậm hơn vài giây.
+- Nối không dây bớt thời gian chờ, và nối lại ngay khi xe từ chối thay vì đợi 10 giây.
+- Mới: Giữ ứng dụng khi bị gián đoạn. Mất kết nối ngắn hoặc dùng chế độ an toàn xong, ứng dụng trở lại đúng chỗ, không tải lại. Mặc định tắt, bật ở trang Màn hình xe.
+- Chế độ an toàn: bật tắt khi đang nối cáp thì app báo trên xe rồi tự nối lại. Khi nối không dây, app tự trở lại sau khi bạn rời ứng dụng ngân hàng đã đánh dấu.
+- Màn hình xe có thêm nút âm lượng và nút Đổi cách hiển thị cho từng ứng dụng. YouTube không còn kẹt trong khung dọc có hai dải đen.
+- Nhạc tự phát lại sau cuộc gọi hoặc ra lệnh giọng nói. Cuộc gọi qua ứng dụng hiện trên xe nếu ứng dụng dùng kiểu thông báo cuộc gọi của Android.
+- Bàn di trên điện thoại: chụm hai ngón để thu nhỏ bản đồ.
 
 ### Thay đổi trong v1.0.28
 - Giao diện điện thoại làm lại: ít chữ, nhiều hình, trang chính cho biết ngay máy đã sẵn sàng lên xe chưa và cần bấm gì.
