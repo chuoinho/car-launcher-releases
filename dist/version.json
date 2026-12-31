@@ -1,7 +1,7 @@
 {
-    "versionCode": 10029,
-    "versionName": "1.0.29",
-    "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.29.apk",
-    "sha256": "b9943f120ddf00ddcf0d30b5cf61043cf46de27f8f0eaf197df87a5a5a4126a5",
-    "notes": "v1.0.29:\n• Nối cáp ổn định hơn: rút cáp cắm lại nhanh không còn bị app làm đứt kết nối. Vừa khởi động lại điện thoại mà cắm vào xe ở nơi có Wi-Fi, app chuẩn bị xong mới chiếu, để rời Wi-Fi vẫn dùng được ứng dụng; riêng lần cắm đó có thể lên hình chậm hơn vài giây.\n• Nối không dây bớt thời gian chờ, và nối lại ngay khi xe từ chối thay vì đợi 10 giây.\n• Mới: Giữ ứng dụng khi bị gián đoạn. Mất kết nối ngắn hoặc dùng chế độ an toàn xong, ứng dụng trở lại đúng chỗ, không tải lại. Mặc định tắt, bật ở trang Màn hình xe.\n• Chế độ an toàn: bật tắt khi đang nối cáp thì app báo trên xe rồi tự nối lại. Khi nối không dây, app tự trở lại sau khi bạn rời ứng dụng ngân hàng đã đánh dấu.\n• Màn hình xe có thêm nút âm lượng và nút Đổi cách hiển thị cho từng ứng dụng. YouTube không còn kẹt trong khung dọc có hai dải đen.\n• Nhạc tự phát lại sau cuộc gọi hoặc ra lệnh giọng nói. Cuộc gọi qua ứng dụng hiện trên xe nếu ứng dụng dùng kiểu thông báo cuộc gọi của Android.\n• Bàn di trên điện thoại: chụm hai ngón để thu nhỏ bản đồ.\n\nNếu đang dùng CarLauncher cũ (1.0.23 trở về trước), không cập nhật đè được: hãy tải Fx Auto từ trang phát hành và cài mới."
+    "versionCode": 10030,
+    "versionName": "1.0.30",
+    "apkUrl": "https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.30.apk",
+    "sha256": "69bbf51862df692a725353e5f07118f40e87c3ff52f74a3434b83c8973e000bf",
+    "notes": "v1.0.30:\n• YouTube: trong ô ngang nhỏ, ứng dụng hiện dạng máy tính bảng, nên vuốt xuống thoát được toàn màn hình. YouTube dùng trên điện thoại vẫn như bình thường.\n• Mới: Tự mở video YouTube toàn màn hình trên xe, mỗi video mới một lần. Mặc định bật, tắt ở trang Màn hình xe.\n• Mất Wi-Fi của xe khi không bật VPN: app không còn báo nhầm là do VPN, và tự nối lại.\n\nNếu đang dùng CarLauncher cũ (1.0.23 trở về trước), không cập nhật đè được: hãy tải Fx Auto từ trang phát hành và cài mới."
 }

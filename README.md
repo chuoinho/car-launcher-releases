@@ -2,14 +2,19 @@
 
 Kho lưu trữ bản cài đặt công khai (OTA) cho **Fx Auto** (`com.fxauto.app`), trước đây là CarLauncher.
 
-## Phiên bản hiện tại: `v1.0.29` (`versionCode: 10029`)
+## Phiên bản hiện tại: `v1.0.30` (`versionCode: 10030`)
 
-- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.29.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.29.apk)
+- **Tải APK trực tiếp**: [`dist/FxAuto-1.0.30.apk`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/FxAuto-1.0.30.apk)
 - **OTA Manifest**: [`dist/version.json`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/version.json)
-- **SHA-256 (APK)**: `b9943f120ddf00ddcf0d30b5cf61043cf46de27f8f0eaf197df87a5a5a4126a5`
+- **SHA-256 (APK)**: `69bbf51862df692a725353e5f07118f40e87c3ff52f74a3434b83c8973e000bf`
 - **Chứng chỉ ký APK (SHA-256)**: `AD:A8:1F:91:3F:11:3A:56:E7:B3:4B:4F:7B:DB:45:33:FF:CA:68:47:24:5D:86:CD:E9:C9:78:68:66:6B:63:5B`
 
 CarLauncher cũ (`com.car.launcher`, 1.0.23 trở về trước) là ứng dụng khác nên không cập nhật đè được: cài Fx Auto từ liên kết trên.
+
+### Thay đổi trong v1.0.30
+- YouTube: trong ô ngang nhỏ, ứng dụng hiện dạng máy tính bảng, nên vuốt xuống thoát được toàn màn hình. YouTube dùng trên điện thoại vẫn như bình thường.
+- Mới: Tự mở video YouTube toàn màn hình trên xe, mỗi video mới một lần. Mặc định bật, tắt ở trang Màn hình xe.
+- Mất Wi-Fi của xe khi không bật VPN: app không còn báo nhầm là do VPN, và tự nối lại.
 
 ### Thay đổi trong v1.0.29
 - Nối cáp ổn định hơn: rút cáp cắm lại nhanh không còn bị app làm đứt kết nối. Vừa khởi động lại điện thoại mà cắm vào xe ở nơi có Wi-Fi, app chuẩn bị xong mới chiếu, để rời Wi-Fi vẫn dùng được ứng dụng; riêng lần cắm đó có thể lên hình chậm hơn vài giây.
