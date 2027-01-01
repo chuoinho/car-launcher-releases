@@ -1,0 +1,13 @@
+voice-model-1.zip: optional on-device voice command model for Fx Auto (English and Vietnamese).
+SHA-256: c169ec934c5fd9841c20bcb0876852c3d9991632f43b81597fbd11c9c8fb768c
+
+Fine-tuned from multilingual-e5-small
+  https://huggingface.co/intfloat/multilingual-e5-small
+  Published under the MIT License, https://opensource.org/license/mit
+
+Trained partly on MASSIVE 1.1 by Amazon.com, Inc. or its affiliates
+  https://github.com/alexa/massive
+  Licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  Changes: sentences were selected, relabelled and corrected, and mixed with our own.
+
+Provided as is, without warranty of any kind.

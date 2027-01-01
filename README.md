@@ -11,6 +11,10 @@ Kho lưu trữ bản cài đặt công khai (OTA) cho **Fx Auto** (`com.fxauto.a
 
 CarLauncher cũ (`com.car.launcher`, 1.0.23 trở về trước) là ứng dụng khác nên không cập nhật đè được: cài Fx Auto từ liên kết trên.
 
+### Gói hiểu câu nói (tùy chọn)
+
+[`dist/voice-model-1.zip`](https://raw.githubusercontent.com/chuoinho/car-launcher-releases/main/dist/voice-model-1.zip) do ứng dụng tự tải khi bạn bấm trong Cài đặt. Giữ nguyên tệp này khi đăng bản mới: app kiểm tra đúng cỡ và SHA-256. Nguồn và giấy phép: [`NOTICE`](dist/voice-model-1.NOTICE.txt).
+
 ### Thay đổi trong v1.0.30
 - YouTube: trong ô ngang nhỏ, ứng dụng hiện dạng máy tính bảng, nên vuốt xuống thoát được toàn màn hình. YouTube dùng trên điện thoại vẫn như bình thường.
 - Mới: Tự mở video YouTube toàn màn hình trên xe, mỗi video mới một lần. Mặc định bật, tắt ở trang Màn hình xe.
